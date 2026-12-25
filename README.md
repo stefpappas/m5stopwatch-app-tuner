@@ -14,6 +14,10 @@ Instrument tuner for the M5Stack StopWatch (C152): captures the microphone, dete
 
 Uses the on-board microphone / ES8311 codec.
 
+## Screenshots
+
+<img src="screenshots/tuner.png" width="230" alt="Tuner: A string, -3 cents, in tune">
+
 ## What is in this repo
 
 ```
